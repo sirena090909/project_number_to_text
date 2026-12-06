@@ -20,7 +20,7 @@
 
 ## Presentation Link
 
-Click [here](YOUR_PRESENTATION_LINK) to open my presentation.
+Click [here](https://github.com/sirena090909/project_number_to_text/blob/819a0d3b885fba70b027699bd5f2e7edec6e28d5/Number%20To%20Text.pdf) to open my presentation.
 
 ## Video Link
 
