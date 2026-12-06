@@ -1,12 +1,12 @@
-Project: Number to Text Converter
+# Project: Number to Text Converter
 
 !Project Image
 
 Prepared By:
 
-Your Name
+Sirena
 
-Contents
+## Contents
 Presentation
 Video
 Description
@@ -15,17 +15,18 @@ Code I Learned
 Screenshots
 Tests
 Conclusion
-Presentation Link
+
+### Presentation Link
 
 Click here to open my presentation.
 
-Video Link
+#### Video Link
 
 Click here to watch my project explanation.
 
-Description
+### Description
 
-This project is about a Number to Text Converter.
+This *project* is about a Number to Text Converter.
 
 The program is written in Java.
 
@@ -33,23 +34,17 @@ The main purpose of this project is to convert numbers from 0 to 1,000,000 into 
 
 The user enters a number, and the program converts it into Kyrgyz words.
 
-Example
+### Example
 
 Input:
-
-text
 19856
 
-
 Output:
-
-text
 он тогуз миң сегиз жүз элүү алты
-
 
 The program also checks whether the entered number is within the allowed range.
 
-Algorithms
+### Algorithms
 
 The program uses simple algorithms and conditions to convert numbers into Kyrgyz words.
 
@@ -100,7 +95,7 @@ This method checks the number and calls the appropriate method to convert it int
 
 I also learned how to use String arrays, conditions, and return statements.
 
-Screenshots
+### Screenshots
 
 Below are screenshots showing how my program works.
 
@@ -138,7 +133,7 @@ The program displays an error message if the entered number is outside the allow
 
 The test cases helped me check the accuracy of the program.
 
-Conclusion
+## Conclusion
 
 In conclusion, this project helped me improve my Java programming skills and understand how number conversion works.
 
