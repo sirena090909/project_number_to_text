@@ -1,7 +1,6 @@
 
 # Project: Number to Text Converter
 
-![Project Image](images/number-converter.png)
 
 ## Prepared By:
 **Sirena Mansurova SCA 25C**
