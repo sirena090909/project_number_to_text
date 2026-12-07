@@ -114,7 +114,7 @@ Below are screenshots showing how my program works.
 
 ### 1. Program Code
 
-![Program Code](images/screenshot1.png)
+![Program Code](https://github.com/sirena090909/project_number_to_text/tree/7f127c23e0d21da95f879cf71c6b561169f8bb09/screenshots1)
 
 ### 2. Program Input and Output
 
