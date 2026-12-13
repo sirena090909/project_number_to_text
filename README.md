@@ -23,7 +23,7 @@ Click [here](https://github.com/sirena090909/project_number_to_text/blob/819a0d3
 
 ## Video Link
 
-Click [here](YOUR_VIDEO_LINK) to watch my project explanation.
+Click [here](https://drive.google.com/file/d/1CNmbvaWhDraWUxqySr3d-kC5lBiZQea7/view?usp=sharing) to watch my project explanation.
 
 ---
 
